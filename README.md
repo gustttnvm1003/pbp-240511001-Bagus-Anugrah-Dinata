@@ -21,6 +21,8 @@ Di bawah ini adalah daftar tautan cepat untuk mengakses hasil pengerjaan setiap 
 | **3** | Responsive Design (Media Queries) | [📂 LKP 2B - Profil Responsif](./lpk-2b) |
 | **4** | JavaScript Fundamentals & DOM (To-Do List JS Murni) | [📂 LKP 3A - To-Do List JS](./lpk-3a) |
 | **5** | React Fundamentals (Konversi To-Do List ke React) | [📂 LKP 3B - To-Do List React](./lpk-3b) |
+| **6** | Back-End dengan Express.js (REST API CRUD In-Memory) | [📂 LKP 4A - Express REST API](./lpk-4a) |
+| **7** | Integrasi Database (Express + MongoDB Atlas) | [📂 LKP 4B - Express + MongoDB](./lpk-4b) |
 
 ## 📸 Screenshot Hasil Eksekusi
 
@@ -62,6 +64,14 @@ c. **Tampilan Mobile (375px)**
 ### Pertemuan 5: React Fundamentals (LKP 3B)
 
 ![To-Do List React](lpk-3b/screenshot-hasil.png)
+
+### Pertemuan 6: Back-End dengan Express.js (LKP 4A)
+
+![GET Semua Item LKP 4A](lpk-4a/screenshots/01-get-all.png)
+
+### Pertemuan 7: Integrasi Database MongoDB Atlas (LKP 4B)
+
+![Collection MongoDB Atlas LKP 4B](lpk-4b/screenshots/06-mongodb-collection.png)
 
 ---
 *Dibuat untuk memenuhi tugas mata kuliah Pemrograman Berbasis Platform (PBP).*
