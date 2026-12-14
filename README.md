@@ -23,6 +23,8 @@ Di bawah ini adalah daftar tautan cepat untuk mengakses hasil pengerjaan setiap 
 | **5** | React Fundamentals (Konversi To-Do List ke React) | [📂 LKP 3B - To-Do List React](./lpk-3b) |
 | **6** | Back-End dengan Express.js (REST API CRUD In-Memory) | [📂 LKP 4A - Express REST API](./lpk-4a) |
 | **7** | Integrasi Database (Express + MongoDB Atlas) | [📂 LKP 4B - Express + MongoDB](./lpk-4b) |
+| **9** | Konsep Event-Driven Programming & JavaFX (Halo, JavaFX!) | [📂 LKP 5A - Form Sapaan JavaFX](./lpk-5a) |
+| **10** | Event Handling Lanjutan & Aplikasi Kalkulator | [📂 LKP 5B - Kalkulator JavaFX](./lpk-5b) |
 
 ## 📸 Screenshot Hasil Eksekusi
 
@@ -72,6 +74,14 @@ c. **Tampilan Mobile (375px)**
 ### Pertemuan 7: Integrasi Database MongoDB Atlas (LKP 4B)
 
 ![Collection MongoDB Atlas LKP 4B](lpk-4b/screenshots/06-mongodb-collection.png)
+
+### Pertemuan 9: Event-Driven Programming & JavaFX (LKP 5A)
+
+![Aplikasi Halo JavaFX LKP 5A](lpk-5a/screenshots/02-input-valid.png)
+
+### Pertemuan 10: Aplikasi Kalkulator JavaFX (LKP 5B)
+
+![Kalkulator JavaFX LKP 5B](lpk-5b/screenshots/01-penjumlahan.png)
 
 ---
 *Dibuat untuk memenuhi tugas mata kuliah Pemrograman Berbasis Platform (PBP).*
